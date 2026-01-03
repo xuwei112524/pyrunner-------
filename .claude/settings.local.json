@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"D:\\\\工具\\\\Cursor_study\\\\gemini_coder\\\\pyrunner：代码运行助手\\\\start.bat\":*)",
+      "Bash(npm run dev)",
+      "Bash(npx vite:*)",
+      "Bash(D:工具Cursor_studygemini_coderpyrunner：代码运行助手start.bat)",
+      "Bash(cmd:*)"
+    ]
+  }
+}

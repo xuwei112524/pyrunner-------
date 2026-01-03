@@ -1,0 +1,5 @@
+{
+  "name": "PyRunner AI 助手",
+  "description": "一个智能 Python 执行环境，利用 Gemini 自动检测依赖，通过 WebAssembly (Pyodide) 安装并在浏览器中即时运行代码。",
+  "requestFramePermissions": []
+}
